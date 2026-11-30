@@ -1,0 +1,134 @@
+{
+  "skill_name": "xpert-fde-question-creation",
+  "coverage": [
+    {
+      "capability": "existing_review",
+      "eval_ids": [
+        1,
+        8
+      ]
+    },
+    {
+      "capability": "local_rubric",
+      "eval_ids": [
+        2,
+        5,
+        13
+      ]
+    },
+    {
+      "capability": "project_scope",
+      "eval_ids": [
+        3,
+        4,
+        10
+      ]
+    },
+    {
+      "capability": "early_project_routing",
+      "eval_ids": [
+        4
+      ]
+    },
+    {
+      "capability": "bonus_exception",
+      "eval_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "capability": "complete_packet_files",
+      "eval_ids": [
+        6,
+        19
+      ]
+    },
+    {
+      "capability": "submission_field_files",
+      "eval_ids": [
+        19
+      ]
+    },
+    {
+      "capability": "non_settlement_judgment",
+      "eval_ids": [
+        6,
+        7,
+        11,
+        12
+      ]
+    },
+    {
+      "capability": "infeasibility_equivalence",
+      "eval_ids": [
+        6,
+        7
+      ]
+    },
+    {
+      "capability": "leakage_missing_inputs",
+      "eval_ids": [
+        8
+      ]
+    },
+    {
+      "capability": "public_freezing",
+      "eval_ids": [
+        9,
+        12
+      ]
+    },
+    {
+      "capability": "threshold_boundaries",
+      "eval_ids": [
+        10
+      ]
+    },
+    {
+      "capability": "batch_distinction",
+      "eval_ids": [
+        11
+      ]
+    },
+    {
+      "capability": "propagated_error_scoring",
+      "eval_ids": [
+        13
+      ]
+    },
+    {
+      "capability": "difficulty_diagnosis",
+      "eval_ids": [
+        14
+      ]
+    },
+    {
+      "capability": "scope_lock_single_skill",
+      "eval_ids": [
+        15,
+        16
+      ]
+    },
+    {
+      "capability": "intrinsic_coupling_and_interactive",
+      "eval_ids": [
+        17
+      ]
+    },
+    {
+      "capability": "feasibility_stop_gate",
+      "eval_ids": [
+        18
+      ]
+    },
+    {
+      "capability": "version_and_run_alignment",
+      "eval_ids": [
+        20
+      ]
+    }
+  ],
+  "trigger_file": "evals/trigger-evals.json",
+  "execution_status": "specifications_only; actual runs archived outside skill"
+}

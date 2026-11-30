@@ -1,0 +1,9 @@
+task_id: <task-id>
+current_version: v1.0
+lifecycle_state: working
+input_version: v1.0
+input_sha256: <64-hex-sha256-of-input-tree>
+scoring_version: v1.0
+latest_frozen_snapshot: none
+latest_clean_run: none
+updated_at: 2026-01-01T00:00:00+08:00

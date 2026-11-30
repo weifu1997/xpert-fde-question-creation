@@ -1,0 +1,4 @@
+record_id,batch_id,type,amount,currency,status,event_at
+E01,ST-01,entitlement,1200.00,CNY,final,2026-11-10T09:00:00+08:00
+P01,ST-01,payment,700.00,CNY,confirmed_paid,2026-11-10T09:20:00+08:00
+P02,ST-01,payment,200.00,CNY,in_transit,2026-11-10T09:50:00+08:00

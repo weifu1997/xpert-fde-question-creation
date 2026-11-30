@@ -1,0 +1,6 @@
+interface:
+  display_name: "Xpert FDE 出题助手"
+  short_description: "创建、完善并审查 Xpert FDE 高价值行业评测题及提交材料"
+  default_prompt: "使用 $xpert-fde-question-creation，先判断工作模式和交付范围，优先使用已有材料；按指定项目工作时先读适用规则，包括只选题或只准备输入的请求。仅在公开资料研究或确需公开补证时确定来源、范围与截止日期，核验并保存快照；保持单主干版本、历史快照与实测目录指纹一致，完成本地交付与一致性检查，分别记录模型和平台证据。"
+policy:
+  allow_implicit_invocation: true

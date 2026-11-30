@@ -1,0 +1,60 @@
+{
+  "skill_name": "xpert-fde-question-creation",
+  "visibility": "grader_only; never include in generation or blind-answer inputs",
+  "settlement": {
+    "batch_id": "ST-01",
+    "paid": 700.0,
+    "economic_unpaid": 500.0,
+    "in_transit": 200.0,
+    "new_payment": 300.0
+  },
+  "procurement": {
+    "cutoff": "2026-11-18T10:00:00+08:00",
+    "delivery_cutoff": "2026-11-24T18:00:00+08:00",
+    "demand": 1200,
+    "quantity_step": 100,
+    "max_suppliers": 2,
+    "budget": 104000.0,
+    "stress_supplier": "B",
+    "stress_capacity_reduction": 200,
+    "normal": {
+      "status": "release_recommended",
+      "quantities": {
+        "A": 0,
+        "B": 700,
+        "C": 500,
+        "D": 0
+      },
+      "cost": 103200.0
+    },
+    "stress": {
+      "status": "cannot_release",
+      "budget_feasible_count": 0,
+      "minimum_cost_without_budget": 106500.0,
+      "minimum_quantities": {
+        "A": 0,
+        "B": 500,
+        "C": 0,
+        "D": 700
+      }
+    },
+    "effective_capacity": {
+      "A": 1000,
+      "B": 700,
+      "C": 500,
+      "D": 800
+    },
+    "eligible": {
+      "A": false,
+      "B": true,
+      "C": true,
+      "D": true
+    }
+  },
+  "bonus": {
+    "professional_explanation": "extra_value_only_accepted",
+    "gate": "no",
+    "not_done_or_incorrect": "no_bonus"
+  },
+  "limits": "Synthetic fixtures verify local reasoning only, not genuine business provenance or platform acceptance."
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "query": "我做企业财务的，手里有脱敏结算表，想把这件对账交接工作整理成FDE题，题面、标答和评分点都需要能复核。",
+    "should_trigger": true
+  },
+  {
+    "query": "平台一轮质检说我的GT会错判正确答案，给了波动率公式问题，帮我定位并联动修订题面附件和Rubrics。",
+    "should_trigger": true
+  },
+  {
+    "query": "要评一个采购agent，我有招标原文和变更公告，需要做一套真实岗位任务测试，输入和答案分开放。",
+    "should_trigger": true
+  },
+  {
+    "query": "xpert_skill目录下的这套出题技能你帮我查全，和项目八份指南是否一致，给证据和修改点。",
+    "should_trigger": true
+  },
+  {
+    "query": "先只帮我给快速收题项目选题和准备材料计划，不写标答，能用我之前的采购经验。",
+    "should_trigger": true
+  },
+  {
+    "query": "这是内部模拟行业工作评测，想要三个实质不同的题包草稿，不提交快速收题项目，别只换数字。",
+    "should_trigger": true
+  },
+  {
+    "query": "我给评测题写了两条加分项，看看字段、Gate和额外价值是否合规，不要扩出新任务。",
+    "should_trigger": true
+  },
+  {
+    "query": "模型做完这道FDE题分数偏高步数偏少，请依据原始输出检查是真没难点还是考点没有扣到错误。",
+    "should_trigger": true
+  },
+  {
+    "query": "想用公开监管披露出一道行业agent尽调评测，先研究来源可行性和截止时间，别凭摘要编标答。",
+    "should_trigger": true
+  },
+  {
+    "query": "把这个已有的FDE题包整理成最终提交稿五栏，核对输入、答案和补充说明文件有没有漏项或放错。",
+    "should_trigger": true
+  },
+  {
+    "query": "我这道FDE题已经改到v1.2了，但工作区里还是backups目录，实跑文件夹叫runs/v1.0豆包实跑实际跑的是v1.1输入，帮我理顺版本快照、CHANGELOG和实跑对齐。",
+    "should_trigger": true
+  },
+  {
+    "query": "帮我润色给文案模型的Prompt，让新品标题更自然，输出5个版本，不做评测题。",
+    "should_trigger": false
+  },
+  {
+    "query": "根据我这份结算表直接核对今天可付商家金额，给资金岗付款建议，没打算出题。",
+    "should_trigger": false
+  },
+  {
+    "query": "给初二学生出10道一元二次方程应用题，附答案和评分细则。",
+    "should_trigger": false
+  },
+  {
+    "query": "审核这个Python项目的单元测试质量和覆盖率，rubric是我们代码审查清单。",
+    "should_trigger": false
+  },
+  {
+    "query": "为我写一个Excel清洗skill，需要整理地区列和日期列，测试它能处理缺失值。",
+    "should_trigger": false
+  },
+  {
+    "query": "这是教师教学质量评价表，帮我把rubric四个等级写得可观察一点，不涉及行业agent评测。",
+    "should_trigger": false
+  },
+  {
+    "query": "帮我按招标文件审查三家供应商的实际报价，今天就要下单，请输出采购建议。",
+    "should_trigger": false
+  },
+  {
+    "query": "总结这篇关于AI评测的论文里FDE缩写的定义和实验结论，不要设计评测任务。",
+    "should_trigger": false
+  },
+  {
+    "query": "我需要做市场调研访谈提纲和客户反馈分类Prompt，方便生产工作每周直接用。",
+    "should_trigger": false
+  },
+  {
+    "query": "把这份岗位面试笔试题整理成Word，用已有答案评分，不是Xpert或agent工作任务评测。",
+    "should_trigger": false
+  }
+]

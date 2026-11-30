@@ -1,0 +1,176 @@
+{
+  "platform_sections": [
+    {
+      "id": "work_content",
+      "name": "作业内容栏",
+      "fields": [
+        {
+          "id": "prompt",
+          "name": "提示词",
+          "source": "input/prompt.md"
+        },
+        {
+          "id": "prompt_attachments",
+          "name": "提示词附件",
+          "source": "input/attachments/"
+        },
+        {
+          "id": "prompt_attachment_necessity",
+          "name": "提示词附件长附件必要性说明1",
+          "source": "submission/prompt-attachment-necessity.md"
+        }
+      ]
+    },
+    {
+      "id": "ideal_execution_and_response",
+      "name": "理想执行与理想回复栏",
+      "fields": [
+        {
+          "id": "ideal_steps",
+          "name": "理想执行步骤（Ideal Steps）",
+          "source": "answer/ideal-steps.md"
+        },
+        {
+          "id": "golden_response",
+          "name": "理想回复文本（golden response）",
+          "source": "answer/golden-response.md"
+        },
+        {
+          "id": "golden_response_attachments",
+          "name": "理想回复附件",
+          "source": "answer/attachments/",
+          "index_source": "submission/golden-response-attachments.md"
+        },
+        {
+          "id": "golden_attachment_necessity",
+          "name": "理想回复附件长附件必要性说明2",
+          "source": "submission/golden-attachment-necessity.md"
+        }
+      ]
+    },
+    {
+      "id": "rubrics",
+      "name": "评分标准栏",
+      "fields": [
+        {
+          "id": "rubrics",
+          "name": "评分标准（rubrics）",
+          "source": "answer/rubrics.md",
+          "subfields": [
+            "Rubric 类型",
+            "核心判分点",
+            "达标标准",
+            "专业判断说明",
+            "依据来源与位置",
+            "数值与容差",
+            "合理替代或判定边界",
+            "Gate 候选及原因"
+          ],
+          "required_subfields": [
+            "Rubric 类型*",
+            "核心判分点*",
+            "达标标准*",
+            "专业判断说明*",
+            "依据来源与位置*"
+          ],
+          "rubric_type_options": [
+            "必需项",
+            "负向项",
+            "加分项"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doubao_work_task",
+      "name": "豆包工作任务模式（2.1 Pro）栏",
+      "fields": [
+        {
+          "id": "difficulty_level",
+          "name": "难度选择",
+          "options": [
+            "低",
+            "中",
+            "高"
+          ],
+          "source": "submission/doubao-response-evaluation.md",
+          "evidence_source": "author/difficulty-ledger.md",
+          "handling": "按本题真实工作机制在低/中/高中选择，不以字数、附件数或预计步数定级。"
+        },
+        {
+          "id": "doubao_rating",
+          "name": "豆包工作任务模式（2.1 Pro）回答评级",
+          "options": [
+            "不达标",
+            "基本达标",
+            "优秀"
+          ],
+          "source": "submission/doubao-response-evaluation.md",
+          "evidence_source": "runs/<run-id>/raw-output.md",
+          "handling": "仅依据真实模型原始输出与本题 GT 评级；未运行时标待实测，不预评。"
+        },
+        {
+          "id": "doubao_evaluation",
+          "name": "豆包工作任务模式（2.1 Pro）回答评价",
+          "source": "submission/doubao-response-evaluation.md",
+          "evidence_source": "runs/<run-id>/",
+          "handling": "结合本题 GT 给出评级依据，引用回答中的具体例子，说明主要优点、主要问题及改进建议；评为优秀时说明达到 GT 水平的具体原因。"
+        }
+      ]
+    },
+    {
+      "id": "additional_requirements",
+      "name": "补充要求栏",
+      "fields": [
+        {
+          "id": "network_required",
+          "name": "是否需要联网",
+          "source": "submission/network-required.md"
+        },
+        {
+          "id": "network_time_limit",
+          "name": "联网信息是否有时间限制",
+          "source": "submission/network-time-limit.md"
+        }
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "prompt_attachment_necessity",
+      "name": "提示词附件长附件必要性说明1",
+      "path": "submission/prompt-attachment-necessity.md",
+      "kind": "necessity"
+    },
+    {
+      "id": "golden_response_attachments",
+      "name": "理想回复附件",
+      "path": "submission/golden-response-attachments.md",
+      "kind": "attachments"
+    },
+    {
+      "id": "golden_attachment_necessity",
+      "name": "理想回复附件长附件必要性说明2",
+      "path": "submission/golden-attachment-necessity.md",
+      "kind": "necessity"
+    },
+    {
+      "id": "doubao_response_evaluation",
+      "name": "豆包工作任务模式（2.1 Pro）回答评价",
+      "path": "submission/doubao-response-evaluation.md",
+      "kind": "evaluation"
+    },
+    {
+      "id": "network_required",
+      "name": "是否需要联网",
+      "path": "submission/network-required.md",
+      "kind": "network"
+    },
+    {
+      "id": "network_time_limit",
+      "name": "联网信息是否有时间限制",
+      "path": "submission/network-time-limit.md",
+      "kind": "network_time"
+    }
+  ]
+}
